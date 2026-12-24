@@ -2,7 +2,7 @@
 
 Plataforma web de apoyo académico entre estudiantes.
 
-## Problema
+## Situación Problemática 
 Muchos estudiantes introvertidos se van de clase con dudas porque no se atreven a preguntar delante del grupo. Esas dudas se acumulan y afectan el estudio de los temas siguientes.
 
 ## Solución
